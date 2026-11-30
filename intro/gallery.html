@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NEON GALLERY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="logo">NEON<span>ID</span></div>
+
+    <div class="nav-links">
+      <a href="index.html">PROFILE</a>
+      <a href="gallery.html" class="active">GALLERY</a>
+      <a href="timeline.html">TIMELINE</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </nav>
+
+  <!-- GALLERY HEADER -->
+  <header class="gallery-header">
+    <small>PERSONAL COLLECTION</small>
+    <h1>MY <span>GALLERY</span></h1>
+    <p>A collection of beautiful moments and memories.</p>
+  </header>
+
+  <!-- GALLERY GRID -->
+  <main class="gallery-container">
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/0cc76611-956f-47ab-866d-eadb793e.jpg"
+             alt="Collection">
+        <div class="image-info">
+          <span>COLLECTION</span>
+          <h3>KFC : DR.DOOM</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/IMG_0119.JPG"
+             alt="Night sky">
+        <div class="image-info">
+          <span>PARTY</span>
+          <h3>Freshy Night 2026</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/LINE_ALBUM_4_260829_1.jpg"
+             alt="Travel">
+        <div class="image-info">
+          <span>TRAVEL</span>
+          <h3>Go To Maha Sarakham</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/Screenshot%202026-08-17%20215624.png"
+             alt="Ocean">
+        <div class="image-info">
+          <span>GAME</span>
+          <h3>Roblox</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/S__43270148.jpg"
+             alt="Forest">
+        <div class="image-info">
+          <span>UNIVERSITY</span>
+          <h3>English With Friends</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://6b0aef66128ea790bfe92537.imgix.net/sandbox/IMG_9721.JPG"
+             alt="Mountain">
+        <div class="image-info">
+          <span>MEETING</span>
+          <h3>With MIC</h3>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="close-btn" id="closeBtn">✕</button>
+  <img id="lightboxImage" src="" alt="">
+  <p id="lightboxTitle"></p>
+</div>
+
+  <footer class="gallery-footer">
+    NEON IDENTITY SYSTEM © 2026
+  </footer>
+
+  <script src="js/canvas.js"></script>
+  <script src="js/gallery.js"></script>
+
+</body>
+</html>
